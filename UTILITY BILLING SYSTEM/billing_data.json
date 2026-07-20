@@ -1,0 +1,26 @@
+{
+  "customers": {
+    "C9e3e1822": {
+      "customer_id": "C9e3e1822",
+      "name": "Grace Muindi",
+      "address": "01000",
+      "contact": "0741592395",
+      "email": "muindigrace403@gmail.com",
+      "account_type": "residential",
+      "created_at": "2026-07-11T16:43:40.613204",
+      "is_active": true
+    }
+  },
+  "bills": {},
+  "payments": {},
+  "stats": {
+    "total_customers": 1,
+    "total_bills": 0,
+    "total_payments": 0,
+    "total_revenue": 0.0,
+    "pending_bills": 0,
+    "overdue_bills": 0
+  },
+  "customer_bills": {},
+  "duplicate_set": []
+}

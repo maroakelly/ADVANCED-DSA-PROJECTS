@@ -1,0 +1,57 @@
+{
+  "donors": {
+    "Da93f6e66": {
+      "donor_id": "Da93f6e66",
+      "name": "Grace Muindi",
+      "blood_type": "A+",
+      "city": "thika",
+      "contact": "0741592395",
+      "email": "muindigrace403@gmail.com",
+      "eligible": true,
+      "assigned": false,
+      "last_donation_date": null,
+      "donation_count": 0,
+      "total_units_donated": 0,
+      "health_status": "good",
+      "created_at": "2026-07-11T16:13:19.118002"
+    }
+  },
+  "recipients": {
+    "REC2ab336e3": {
+      "recipient_id": "REC2ab336e3",
+      "name": "Hailey",
+      "blood_type": "A-",
+      "city": "nyeri",
+      "contact": "0774768021",
+      "email": "hailey@gmail.com",
+      "medical_history": "",
+      "created_at": "2026-07-11T16:14:09.972407"
+    }
+  },
+  "requests": {
+    "R1223fb53": {
+      "request_id": "R1223fb53",
+      "blood_type": "O-",
+      "quantity": 10,
+      "urgency": 3,
+      "city": "wajir",
+      "patient_name": "Mildred",
+      "hospital_name": "Wajir Level 5",
+      "contact": "0712345678",
+      "recipient_id": null,
+      "status": "pending",
+      "created_at": "2026-07-11T16:15:14.917852",
+      "matched_donor_id": null,
+      "fulfilled_at": null,
+      "expiry_time": "2026-07-12T16:15:14.917852"
+    }
+  },
+  "donations": {},
+  "stats": {
+    "total_donors": 1,
+    "total_recipients": 1,
+    "total_requests": 1,
+    "total_donations": 0,
+    "urgent_requests_handled": 0
+  }
+}

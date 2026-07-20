@@ -1,0 +1,13 @@
+[
+  {
+    "transaction_id": "TXN_0",
+    "status": "COMMITTED",
+    "start_time": "2026-07-11T16:43:40.610975",
+    "end_time": "2026-07-11T16:43:40.617283",
+    "operations": [
+      {
+        "name": "register_customer"
+      }
+    ]
+  }
+]
